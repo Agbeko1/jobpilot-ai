@@ -1,0 +1,10 @@
+# Store text files with LF line endings in the repository, whatever the
+# operating system. Stops "LF will be replaced by CRLF" warnings on Windows
+# and keeps shell scripts runnable on Linux (Vercel, CI).
+* text=auto eol=lf
+
+*.sh text eol=lf
+*.png binary
+*.jpg binary
+*.ico binary
+*.woff2 binary
